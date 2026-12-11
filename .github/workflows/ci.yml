@@ -1,0 +1,34 @@
+name: BotPanel CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: botpanel-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Build, unit tests and worker smoke tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.16"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Build dashboard assets
+        run: npm run build
+      - name: Run unit tests
+        run: npm test
+      - name: Run deterministic Worker smoke tests
+        run: npm run smoke
