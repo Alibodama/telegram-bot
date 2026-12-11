@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/telegram-bot.svg" width="100%" alt="telegram bot — ALIBODAMA project preview" />
+</div>
+
 <div align="center">
 
 <img src="assets/readme/botpanel-logo.svg" alt="BotPanel" width="120">
