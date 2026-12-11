@@ -1478,3 +1478,13 @@ npx wrangler tail
 <a href="README.en.md"><img src="assets/readme/lang-en.svg" alt="Read in English" height="42"></a>
 
 </div>
+
+---
+
+<div align="center">
+  <a href="https://github.com/Alibodama"><img src="https://img.shields.io/badge/ALIBODAMA-Developer%20Portfolio-15243B?style=for-the-badge&logo=github&logoColor=white" alt="ALIBODAMA Developer Portfolio" /></a>
+  <br/><br/>
+  <a href="https://github.com/Alibodama">GitHub Profile</a> · <a href="https://www.youtube.com/@alibodama">YouTube</a> · <a href="https://t.me/alibodama">Telegram</a>
+  <br/>
+  <sub>Part of the ALIBODAMA GitHub workspace. Existing project credits, upstream notices, and license terms remain applicable.</sub>
+</div>
